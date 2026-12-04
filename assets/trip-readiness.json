@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-12-05",
   "timezone": "Asia/Kolkata",
   "gates": [
     {
@@ -52,10 +52,10 @@
     },
     {
       "id": "show",
-      "title": "4 Dec · 09:00 · Jail-show reminder",
-      "detail": "Book five for 11 Dec when released: 17:50 Hindi preferred, 18:50 English fallback. Museum entry is separate. Tickets not bought yet.",
-      "state": "open",
-      "phase": "scheduled",
+      "title": "Cellular Jail · museum and show paid",
+      "detail": "11 Dec · museum target 15:00–16:00 · English show 18:30. Entry from 18:15 with photo ID. Both tickets are in the wallet.",
+      "state": "complete",
+      "phase": "booked",
       "shortTitle": "Cellular Jail show tickets"
     },
     {
@@ -68,17 +68,17 @@
   ],
   "days": {
     "11": {
-      "headline": "12:25 ticketed arrival · museum 15:00–16:00 · show still to book",
-      "status": "Flight booked · airport pickup included",
+      "headline": "12:25 arrival · museum 15:00–16:00 · English show 18:30",
+      "status": "Flight, museum and show booked",
       "navigate": "https://www.google.com/maps/dir/?api=1&destination=11.675%2C92.748&travelmode=driving&dir_action=navigate",
       "navLabel": "Cellular Jail",
       "take": [
         "Original photo ID",
-        "Private flight/hotel copies",
+        "Flight, museum and show tickets",
         "Water + light day bag"
       ],
       "tonight": "Confirm tomorrow’s Baratang driver, pickup/convoy, waiting and local extras. Eat and sleep early.",
-      "protect": "If delayed, move the museum to 17 Dec afternoon."
+      "protect": "Reach the jail by 18:00 for show entry from 18:15. Bring photo ID and both tickets."
     },
     "12": {
       "headline": "~03:00 cab pickup · confirm with the driver",
@@ -263,7 +263,7 @@
   ],
   "reminders": {
     "status": "draft_not_activated",
-    "activation": "General preparation and trip reminders remain inactive until preparation starts. The explicitly requested one-time Cellular Jail booking check is separately scheduled for 4 Dec at 09:00 IST.",
+    "activation": "General preparation and trip reminders remain inactive until preparation starts.",
     "audience": "Team andaman group plus each member individually; verify the then-current group roster privately before sending.",
     "noisePolicy": "Only useful alerts. Bundle preparation tasks, avoid duplicate reminders, no alerts for optional sightseeing; notify again only for a material time/location change or unresolved essential action.",
     "preparation": [
@@ -287,16 +287,7 @@
       }
     ],
     "channels": "A static website cannot send scheduled WhatsApp notifications. Calendar/reminder alerts and any WhatsApp delivery must be configured and tested in the preparation phase; delivery is not active or guaranteed by this plan.",
-    "scheduledExceptions": [
-      {
-        "name": "Cellular Jail show booking check",
-        "date": "2026-12-04",
-        "time": "09:00",
-        "timezone": "Asia/Kolkata",
-        "repeat": "once",
-        "purpose": "Check and remind to book five adults for 11 Dec; no payment made by the reminder."
-      }
-    ]
+    "scheduledExceptions": []
   },
   "waitingForUser": []
 }
