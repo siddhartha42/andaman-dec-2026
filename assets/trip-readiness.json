@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-10",
   "timezone": "Asia/Kolkata",
   "gates": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "cab",
       "title": "Baratang package confirmed · ₹10,000",
-      "detail": "Includes first airport pickup, cab and five cave-speedboat tickets. ₹1,000 token requested, payment unverified. Driver/timing and local extras to confirm; keep ₹13,000 overall.",
+      "detail": "The ₹10,000 package includes airport pickup, Baratang cab and five cave-speedboat tickets. Day 1 sightseeing cab: ₹1,800. ₹2,000 transport advance paid on 10 Dec. ₹9,800 remains across the ₹10,000 package and ₹1,800 Day 1 cab, before extras. Confirm timing and local extras.",
       "state": "complete",
       "phase": "booked"
     },
@@ -46,7 +46,7 @@
     {
       "id": "transfers",
       "title": "Arrange local rides",
-      "detail": "Book for five adults plus bags. First airport pickup is included; settle early ferry rides the previous evening. Arrange Pibo bag storage after 09:00 checkout on 18 Dec.",
+      "detail": "Day 1: included airport pickup and ₹1,800 sightseeing cab. Arrange remaining rides for five plus bags. Settle early ferry rides the previous evening and arrange bag storage after Pibo’s 09:00 checkout.",
       "state": "open",
       "phase": "arrival"
     },
@@ -61,15 +61,15 @@
     {
       "id": "hotels",
       "title": "Settle balances when due",
-      "detail": "Water activities: ₹41,173 remaining. Count advances once; confirm Pibo’s ₹2,000 allocation and the final extra-adult charge at settlement.",
+      "detail": "Water activities: ₹41,173 due. Driver: ₹9,800 expected before extras, after the ₹2,000 advance. Confirm Pibo’s earlier lodging credit and the final extra-adult charge at settlement.",
       "state": "open",
       "phase": "during_trip"
     }
   ],
   "days": {
     "11": {
-      "headline": "12:25 arrival · museum 15:00–16:00 · English show 18:30",
-      "status": "Flight, museum and show booked",
+      "headline": "12:25 arrival · museum 15:00 · optional Corbyn’s Cove · show 18:30",
+      "status": "₹1,800 sightseeing cab · airport pickup included",
       "navigate": "https://www.google.com/maps/dir/?api=1&destination=11.675%2C92.748&travelmode=driving&dir_action=navigate",
       "navLabel": "Cellular Jail",
       "take": [
@@ -77,12 +77,12 @@
         "Flight, museum and show tickets",
         "Water + light day bag"
       ],
-      "tonight": "Confirm tomorrow’s Baratang driver, pickup/convoy, waiting and local extras. Eat and sleep early.",
-      "protect": "Reach the jail by 18:00 for show entry from 18:15. Bring photo ID and both tickets."
+      "tonight": "Quick dinner after the show. Target hotel drop by 21:00 and confirm the Baratang pickup with the driver.",
+      "protect": "Leave Corbyn’s Cove by 17:05 if you go. Be at the show entrance by 18:00, with photo ID and both tickets."
     },
     "12": {
       "headline": "~03:00 cab pickup · confirm with the driver",
-      "status": "₹10,000 package confirmed · token unverified",
+      "status": "₹10,000 package · ₹2,000 advance credited across cab bookings",
       "navigate": null,
       "navLabel": null,
       "take": [
@@ -92,7 +92,7 @@
         "Charged phone + small torch"
       ],
       "tonight": "Pack for Havelock and arrange tomorrow’s jetty drop.",
-      "protect": "Confirm the return convoy and local extras. Mud Volcano is optional; main bags stay at the hotel."
+      "protect": "Confirm the return convoy, driver payment split and local extras. Mud Volcano is optional; main bags stay at the hotel."
     },
     "13": {
       "headline": "Report at Haddo 11:30 · ferry sails 12:30",
